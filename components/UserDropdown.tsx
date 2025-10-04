@@ -22,7 +22,7 @@ const UserDropdown = () => {
     router.push("/sign-in");
   };
 
-  const user = { name: "Jeremy Ma", email: "jeremyma@gmail.com" };
+  const user = { name: "Jeremy Ma", email: "jeremyma27@gmail.com" };
 
   return (
     <DropdownMenu>
